@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**bo3eed/bo3eed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ⭐ Yasser Eid Alsharari  
+**Software Engineering Student @ Jouf University** • 🇸🇦 Saudi Arabia  
+Building **real web apps** + **creative game prototypes**  
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ What I do
+🧩 Full-stack web with **PHP + MySQL** (XAMPP)  
+🧠 Clean design: **ERD • UML • RBAC • Layered Architecture**  
+🎮 Fun side quests: **HTML Canvas 2D games + Pixel-Art vibes**
+
+<br/>
+
+### 🛠️ Stack I use
+`PHP` `MySQL` `JavaScript` `HTML` `CSS` `Python` `Java`  
+`Git` `GitHub` `VS Code` `phpMyAdmin`
+
+<br/>
+
+### 🚀 Highlight Projects
+🌾 **Agricultural Equipment Rental Platform** (Farmer/Owner/Admin, booking, notifications, RTL UI)  
+🏫 **Student Management System** (records, admin ops, database-first approach)  
+⭐ **2D Platformer (Canvas)** (movement, bosses, animations, stages)
+
+<br/>
+
+### 🌙 Currently leveling up
+🔐 PHP security basics • ✨ UI/UX polish • 📄 better documentation • 🎯 game performance
+
+<br/>
+
+### 📫 Reach me
+GitHub: https://github.com/bo3eed • Email: *(add yours)* • LinkedIn: *(add yours)*
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=bo3eed&show_icons=true" height="150" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bo3eed&layout=compact" height="150" />
+
+<br/><br/>
+
+**✨ “Code with structure. Build with creativity.” ✨**
+
+</div>

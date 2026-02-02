@@ -32,9 +32,7 @@ Building **real web apps** + **creative game prototypes**
 <br/>
 
 ### 📫 Reach me
-GitHub: https://github.com/bo3eed • Email: *(add yours)* • LinkedIn: *(add yours)*
-
-<br/>
+GitHub: https://github.com/bo3eed • Email: *(yassereidkhames@gmail.com)* • LinkedIn: *(https://www.linkedin.com/in/yassr-alsharari-4448a7389/)*
 
 <img src="https://github-readme-stats.vercel.app/api?username=bo3eed&show_icons=true" height="150" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bo3eed&layout=compact" height="150" />
